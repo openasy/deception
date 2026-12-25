@@ -95,6 +95,8 @@ are on http://localhost:8080, the API reference at http://localhost:8080/api/doc
 | `DECEPTION_INCIDENTS_TOKEN` | | An Incidents API token with the editor role; each trigger opens an incident |
 | `DECEPTION_INCIDENTS_SEVERITY` | `critical` | The severity of those incidents |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `DECEPTION_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `DECEPTION_DB` | `/data/deception.db` | SQLite file (WAL), on the `/data` volume |
 | `DECEPTION_RETENTION_DAYS` | `365` | Triggers older than this are deleted; canaries stay |
